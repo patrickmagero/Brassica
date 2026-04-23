@@ -1,0 +1,9 @@
+{
+  "additionalFiles": "../..",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "",
+  "fqbn": "esp32:esp32:esp32",
+  "hardwareFolders": "/home/patrick-btw/.arduino15/packages/esp32/hardware/esp32/3.3.8,/home/patrick-btw/.arduino15/packages/esp32/hardware/esp32/3.3.8",
+  "otherLibrariesFolders": "/home/patrick-btw/Arduino/libraries",
+  "sketchLocation": "/home/patrick-btw/Documents/Pwani_University/Brassica_Project"
+}

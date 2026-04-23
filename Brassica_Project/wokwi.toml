@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = 'Brassica_Project.ino.bin'
+elf = 'Brassica_Project.ino.elf'
